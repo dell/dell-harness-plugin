@@ -85,6 +85,12 @@ Contributions are welcome. See the [contributors](CONTRIBUTORS.md), and read
 must be signed off under the Developer Certificate of Origin (`git commit -s`).
 Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+## Primary contributor and maintainer
+
+Kirankumar Bhusanurmath (Kirankumar.Bhusanurmath@dell.com), Dell Technologies, is the
+primary contributor and a maintainer of this project. Questions about maintenance,
+reviews, and releases can be directed to this address.
+
 ## Security
 
 Do not report security vulnerabilities through public GitHub issues. Follow
